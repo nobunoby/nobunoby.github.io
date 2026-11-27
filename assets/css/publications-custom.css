@@ -72,6 +72,11 @@
   --tag-ink: #784306;
 }
 
+.tag-safety {
+  --tag-color: 130, 75, 155;
+  --tag-ink: #603976;
+}
+
 .tag-uncertainty {
   --tag-color: 183, 67, 87;
   --tag-ink: #92263f;
@@ -103,6 +108,9 @@ html[data-theme="dark"] .tag-drones {
 }
 html[data-theme="dark"] .tag-off-road {
   --tag-ink: #ffdc9b;
+}
+html[data-theme="dark"] .tag-safety {
+  --tag-ink: #ead0f6;
 }
 html[data-theme="dark"] .tag-uncertainty {
   --tag-ink: #ffc5ce;

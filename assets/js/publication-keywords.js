@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Drones (UAVs)": "tag-drones",
     "Off-Road Vehicles": "tag-off-road",
     Uncertainty: "tag-uncertainty",
+    Safety: "tag-safety",
     "Active Learning": "tag-active-learning",
   };
 
